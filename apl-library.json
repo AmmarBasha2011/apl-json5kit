@@ -1,20 +1,20 @@
 {
-  "name": "json5kit",
-  "package": "json5kit",
-  "version": "1.0.0",
-  "title": "مكتبة json5kit — مكتبة json5kit للغة APL للغة APL",
-  "description": "مكتبة json5kit للغة APL. كلمات عربية للغة APL تلف حزمة json5kit.",
-  "entry": "json5kit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "json5kit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "json5kit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-json5kit"
+ "name": "json5kit",
+ "package": "json5kit",
+ "version": "1.0.0",
+ "title": "مكتبة json5kit للغة APL",
+ "description": "مكتبة json5kit للغة APL. كلمات عربية للغة APL تلف حزمة json5kit.",
+ "entry": "json5kit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "json5kit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "json5kit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-json5kit"
 }
