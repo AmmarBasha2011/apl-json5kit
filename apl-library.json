@@ -3,7 +3,7 @@
  "package": "json5kit",
  "version": "1.0.0",
  "title": "مكتبة json5kit للغة APL",
- "description": "مكتبة json5kit للغة APL. كلمات عربية للغة APL تلف حزمة json5kit.",
+ "description": "تحليل صيغ JSON وJSONC وJSON5 بأسماء عربية: القراءة الدائرية ومعالجة الأخطاء.",
  "entry": "json5kit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
